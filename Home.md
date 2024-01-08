@@ -8,7 +8,7 @@
 
 4. 🌐 [Integreren]()
 
-5. 🖲 [Testen]()
+5. 🧪 [Testen]()
 
 6. 🦵🏼 [Standups]()
 
