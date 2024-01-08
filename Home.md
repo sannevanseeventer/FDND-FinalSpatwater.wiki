@@ -4,7 +4,7 @@
 
 2. ✍🏼 [Ontwerpen]()
 
-3. 🛠 [Bouwen]()
+3. 🏗️ [Bouwen]()
 
 4. 📲 [Integreren]()
 
