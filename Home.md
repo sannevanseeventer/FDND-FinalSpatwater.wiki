@@ -6,7 +6,7 @@
 
 3. 🏗️ [Bouwen]()
 
-4. 📲 [Integreren]()
+4. 🌐 [Integreren]()
 
 5. 🖲 [Testen]()
 
