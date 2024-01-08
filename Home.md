@@ -1,1 +1,6 @@
-Welcome to the FDND-FinalSpatwater wiki!
+Navigeer door onze wiki
+* Analyseren
+* Ontwerpen
+* Bouwen
+* Integreren
+* Testen
